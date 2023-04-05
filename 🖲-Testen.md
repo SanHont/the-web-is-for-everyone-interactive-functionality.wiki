@@ -1,1 +1,3 @@
-p
+Tijdens de code & design review op 31-03-2023 hebben wij (de studenten die bij de zelfde opdrachtgever zitten) elkaars werk beoordeeld en waar nodig was feedback gegeven. Het testen hebben we gedaan door op verschillende devices en browsers de websites te bezoeken. We hebben voornamelijk de browsers: safari, arc en google chrome gebruikt. Ook hebben we verschillen formaten van devices gebruikt.
+
+Tijdens het testen kreeg ik feedback op mijn ontwerp en ook kwam ik er achter dat mijn website nog niet responsive was. 
