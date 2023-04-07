@@ -118,3 +118,7 @@ server.post("/form", (request, response) => {
   });
 });
 ```
+
+Ik heb ook de kleuren van de styleguide voor deze opdracht meegenomen in mijn website, ik heb voor elke kleur variabelen aangemaakt zodat ik ze makkelijk kan gebruiken. Dit heb ik in mijn CSS gedaan en ik heb deze in de root aangemaakt.
+
+<img src="https://user-images.githubusercontent.com/112860052/230612541-6b4cc418-9367-4b2f-afd8-a48e003e56ea.png" width="60%">
